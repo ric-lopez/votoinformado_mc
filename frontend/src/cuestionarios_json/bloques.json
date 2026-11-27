@@ -1,0 +1,23 @@
+[
+
+ {
+ "blockID":"bloque-b",
+ "name": "BLOQUE B. PARTICIPACIÓN Y DEMOCRACIA EN EL ESTADO"
+ },
+ {
+ "blockID":"bloque-c",
+ "name": "BLOQUE C.  GOBERNADOR"
+ },
+ {
+ "blockID":"bloque-d",
+ "name": "BLOQUE D. FISCALIZACIÓN Y FINANZAS PÚBLICAS ESTADO"
+ },
+ {
+ "blockID":"bloque-e",
+ "name": "BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS"
+ },
+ {
+ "blockID":"bloque-f",
+ "name": "BLOQUE F. SITUACIÓN DEL ESTADO Y TEMAS DE COYUNTURA"
+ }
+]

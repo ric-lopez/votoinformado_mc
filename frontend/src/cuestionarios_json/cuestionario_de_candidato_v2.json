@@ -1,0 +1,150 @@
+{
+	"blocks":[
+		{
+			"name": "block",
+			"id": "block-1",
+			"attributes": {
+				"type": "block",
+				"visible":true,
+				"label": "BLOQUE A. SOCIEDAD Y DEMOCRACIA EN EL ESTADO",
+				"buttonText": "Continuar",
+				"quotationMarks": true
+			}
+		},
+		{
+			"name": "block",
+			"id": "block-2",
+			"attributes": {
+				"type": "block",
+				"visible":true,
+				"label": "BLOQUE B. VIDA CIVIL ",
+				"buttonText": "Continuar",
+				"quotationMarks": true
+			}
+		}
+	],
+
+	"welcome-screen":{
+			"name": "welcome-screen",
+			"id": "welcome-screen",
+			"attributes": {
+				"label": "Bienvenido al Cuestionario de Voto Informado 2023",
+				"description": "Las preguntas de este cuestionario fueron elaboradas por el Comité Académico de Voto Informado. A nombre de la UNAM y el INE agradecemos su disposición y colaboración en el presente ejercicio de creación de información útil y relevante para el proceso electoral del 2023. ",
+				"buttonText": "Comenzar",
+				"visible":true,
+				"attachment": {
+					"type": "image",
+					"url":
+					"static/logos/LOGOVOTO1.png"
+				},
+				"attachmentMaxWidth": "300px"
+			}
+	},
+
+
+	"questions":[
+		{
+			"name": "welcome-screen",
+			"id": "welcome-screen",
+			"attributes": {
+				"label": "Bienvenido al Cuestionario de Voto Informado 2023",
+				"description": "Las preguntas de este cuestionario fueron elaboradas por el Comité Académico de Voto Informado. A nombre de la UNAM y el INE agradecemos su disposición y colaboración en el presente ejercicio de creación de información útil y relevante para el proceso electoral del 2023. ",
+				"buttonText": "Comenzar",
+				"visible":true,
+				"attachment": {
+					"type": "image",
+					"url":
+					"static/logos/LOGOVOTO1.png"
+				},
+				"attachmentMaxWidth": "300px"
+			}
+		},
+		
+		{
+			"name": "question",
+			"id": "preg0001",
+			"attributes": {
+				"type": "dropdown",
+				"visible":false,
+				"required": true,
+				"label": "¿Qué tan satisfecho(a) o insatisfecho(a) está usted con el sistema democrático que tenemos hoy en el estado?",
+				"buttonText": "Continuar",
+				"choices": [
+					{
+						"label": "Totalmente satisfecho (a).",
+						"value": "opc1"
+					},
+					{
+						"label": "Muy  satisfecho (a).",
+						"value": "opc2"
+					},
+					{
+						"label": "Poco satisfecho (a).",
+						"value": "opc3"
+					},
+					{
+						"label": "Nada satisfecho (a).",
+						"value": "opc4"
+					},
+					{
+						"label": "Prefiero no contestar",
+						"value": "opc5"
+					}
+				]
+			}
+		},
+		{
+			"name": "question",
+			"id": "preg0002",
+			"attributes": {
+				"type": "dropdown",
+				"visible":false,
+				"required": true,
+				"label": "¿Qué tan satisfecho(a) o insatisfecho(a) está usted asdasdas?",
+				"buttonText": "Continuar",
+				"choices": [
+					{
+						"label": "Totalmente satisfecho (a).",
+						"value": "opc1"
+					},
+					{
+						"label": "Muy  satisfecho (a).",
+						"value": "opc2"
+					},
+					{
+						"label": "Poco satisfecho (a).",
+						"value": "opc3"
+					},
+					{
+						"label": "Nada satisfecho (a).",
+						"value": "opc4"
+					},
+					{
+						"label": "Prefiero no contestar",
+						"value": "opc5"
+					}
+				]
+			}
+		},
+		{
+			"name": "end-screen",
+			"id": "end-screen",
+			"attributes": {
+				"label": "Gracias por participar",
+				"description": "Fin de la encuesta",
+				"buttonText": "Guardar respuestas",
+				"cancelButtonText": "Reiniciar",
+				"visible":true,
+				"attachment": {
+					"type": "image",
+					"url":
+					"static/logos/LOGOVOTO1.png"
+				},
+				"attachmentMaxWidth": "300px"
+			}
+		}
+
+
+		]
+}
+

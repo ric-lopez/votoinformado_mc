@@ -1,0 +1,28 @@
+
+
+
+#maps-section img{
+	
+}
+
+#maps-section .maps-container{
+	
+}
+
+#maps-section .map{
+	margin: 20px;
+	border: 1px solid silver;
+}
+
+
+#maps-section .map-title{
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#maps-section .header-title{
+	margin-top: 50px;
+	margin-bottom: 50px;
+}

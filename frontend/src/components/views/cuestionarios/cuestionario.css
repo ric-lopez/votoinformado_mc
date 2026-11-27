@@ -1,0 +1,32 @@
+.answer-hidden{
+		visibility: visible;
+}
+
+
+.img-cuestionario{
+	width: 30%;
+}
+
+.candidate-resp-badge-size{
+	font-size: 1em !important;
+}
+
+
+.full-height-cuestionario{
+	height: 100%;
+}
+
+/*
+.container-cuestionario {
+  
+  position: relative;
+}
+
+.vertical-center {
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  width: 100%;
+}*/

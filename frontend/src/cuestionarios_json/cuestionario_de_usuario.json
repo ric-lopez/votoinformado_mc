@@ -1,0 +1,239 @@
+[
+
+
+
+
+
+
+	{
+	"name": "welcome-screen",
+	"id": "welcome-screen",
+	"attributes": {
+		"label": "Bienvenido al Cuestionario de Voto Informado 2023",
+		"description": "Las preguntas de este cuestionario fueron elaboradas por el Comité Académico de Voto Informado. A nombre de la UNAM y el INE agradecemos su disposición y colaboración en el presente ejercicio de creación de información útil y relevante para el proceso electoral del 2023. ",
+		"buttonText": "Comenzar",
+		"visible":true,
+		"attachment": {
+			"type": "image",
+			"url":
+			"static/logos/LOGOVOTO1.png"
+		},
+		"attachmentMaxWidth": "300px"
+	}
+},
+{
+	"name": "statement",
+	"id": "statement-2",
+	"attributes": {
+		"type": "statement",
+		"visible":false,
+		"label": "BLOQUE B. SOCIEDAD Y DEMOCRACIA EN EL ESTADO",
+		"buttonText": "Continuar",
+		"quotationMarks": true
+	}
+},
+{
+	"name": "question",
+	"id": "preg0001",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"label": "¿Qué tan satisfecho(a) o insatisfecho(a) está usted con el sistema democrático que tenemos hoy en el estado?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Totalmente satisfecho (a).",
+				"value": "opc1"
+			},
+			{
+				"label": "Muy  satisfecho (a).",
+				"value": "opc2"
+			},
+			{
+				"label": "Poco satisfecho (a).",
+				"value": "opc3"
+			},
+			{
+				"label": "Nada satisfecho (a).",
+				"value": "opc4"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc5"
+			}
+		]
+	}
+},
+{
+	"name": "question",
+	"id": "preg0002",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"label": "¿Qué tan satisfecho(a) o insatisfecho(a) está usted asdasdas?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Totalmente satisfecho (a).",
+				"value": "opc1"
+			},
+			{
+				"label": "Muy  satisfecho (a).",
+				"value": "opc2"
+			},
+			{
+				"label": "Poco satisfecho (a).",
+				"value": "opc3"
+			},
+			{
+				"label": "Nada satisfecho (a).",
+				"value": "opc4"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc5"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0003",
+	"attributes": {
+		"type": "multiple",
+		"visible":false,
+		"required": true,
+		"label": "9. ¿Qué tan de acuerdo o en desacuerdo está con las siguientes frases?",
+		"buttonText": "Continuar",
+		"subquestions":[
+			
+			{
+				"name": "subquestion",
+				"id": "preg0003-1",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "1. Las candidatas a gobernadora participan en condiciones de equidad en la contienda electoral. ",
+					"choices": [
+						{
+							"label": "Totalmente satisfecho (a).",
+							"value": "opc1"
+						},
+						{
+							"label": "Muy  satisfecho (a).",
+							"value": "opc2"
+						},
+						{
+							"label": "Poco satisfecho (a).",
+							"value": "opc3"
+						},
+						{
+							"label": "Nada satisfecho (a).",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+			{
+				"name": "subquestion",
+				"id": "preg0003-2",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "2. Los topes a los gastos de campaña para la elección a gobernadora del estado se respetan.",
+					"choices": [
+						{
+							"label": "Totalmente satisfecho (a).",
+							"value": "opc1"
+						},
+						{
+							"label": "Muy  satisfecho (a).",
+							"value": "opc2"
+						},
+						{
+							"label": "Poco satisfecho (a).",
+							"value": "opc3"
+						},
+						{
+							"label": "Nada satisfecho (a).",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0003-3",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "3. Los medios de comunicación brindan una cobertura equitativa e imparcial sobre las candidatas a la gubernatura durante el proceso electoral.",
+					"choices": [
+						{
+							"label": "Totalmente satisfecho (a).",
+							"value": "opc1"
+						},
+						{
+							"label": "Muy  satisfecho (a).",
+							"value": "opc2"
+						},
+						{
+							"label": "Poco satisfecho (a).",
+							"value": "opc3"
+						},
+						{
+							"label": "Nada satisfecho (a).",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			}
+
+
+
+		]
+
+
+	}
+},
+
+
+{
+	"name": "end-screen",
+	"id": "end-screen",
+	"attributes": {
+		"label": "Gracias por participar",
+		"description": "Fin de la encuesta",
+		"buttonText": "Guardar respuestas",
+		"cancelButtonText": "Reiniciar",
+		"visible":true,
+		"attachment": {
+			"type": "image",
+			"url":
+			"static/logos/LOGOVOTO1.png"
+		},
+		"attachmentMaxWidth": "300px"
+	}
+}
+
+
+]

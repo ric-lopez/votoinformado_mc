@@ -1,0 +1,2836 @@
+[
+
+
+
+
+
+
+	{
+	"name": "welcome-screen",
+	"id": "welcome-screen",
+	"attributes": {
+		"label": "Bienvenido(a) al Cuestionario de Voto Informado 2023 Estado de México",
+		"description": "Las preguntas de este cuestionario fueron elaboradas por el Comité Académico de Voto Informado. A nombre de la UNAM y el INE agradecemos su disposición y colaboración en el presente ejercicio de creación de información útil y relevante para el proceso electoral del 2023. ",
+		"buttonText": "Comenzar",
+		"visible":true,
+		"required": true,
+		"attachment": {
+			"type": "image",
+			"url":
+			"static/logos/LOGOVOTO1.png"
+		},
+		"attachmentMaxWidth": "300px"
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0001",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-b",
+		"block":"BLOQUE B. PARTICIPACIÓN Y DEMOCRACIA EN EL ESTADO",
+		"label": "1. ¿Qué tan satisfecho(a) o insatisfecho(a) está usted con la democracia que tenemos hoy en el estado?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Totalmente satisfecho (a).",
+				"value": "opc1"
+			},
+			{
+				"label": "Muy  satisfecho (a).",
+				"value": "opc2"
+			},
+			{
+				"label": "Poco satisfecho (a).",
+				"value": "opc3"
+			},
+			{
+				"label": "Nada satisfecho (a).",
+				"value": "opc4"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc5"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0002",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-b",
+		"block":"BLOQUE B. PARTICIPACIÓN Y DEMOCRACIA EN EL ESTADO",
+		"label": "2. ¿Qué tan satisfecho(a) o insatisfecho(a) está usted con el actual proceso para elegir gobernadora del estado? ",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Totalmente satisfecho (a).",
+				"value": "opc1"
+			},
+			{
+				"label": "Muy  satisfecho (a).",
+				"value": "opc2"
+			},
+			{
+				"label": "Poco satisfecho (a).",
+				"value": "opc3"
+			},
+			{
+				"label": "Nada satisfecho (a).",
+				"value": "opc4"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc5"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0003",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-b",
+		"block":"BLOQUE B. PARTICIPACIÓN Y DEMOCRACIA EN EL ESTADO",
+		"label": "3. ¿Cuál cree usted que es la mejor forma en la que la ciudadanía puede influir más en la vida pública del estado?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Votar en las elecciones para elegir representantes populares.",
+				"value": "opc1"
+			},
+			{
+				"label": "Participar en las campañas de gobernador del estado. ",
+				"value": "opc2"
+			},
+			{
+				"label": "Participar en manifestaciones públicas.",
+				"value": "opc3"
+			},
+			{
+				"label": "Firmar peticiones para los candidatos a gobernador.",
+				"value": "opc4"
+			},
+			{
+				"label": "Ser candidatos a puestos de elección popular.",
+				"value": "opc5"
+			},
+
+			{
+				"label": "Exigir resultados a los(as) funcionarios(as) del estado. ",
+				"value": "opc6"
+			},
+			{
+				"label": "No es posible para los(as) ciudadanos(as) influir en la vida pública del estado.",
+				"value": "opc7"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc8"
+			},
+			{
+				"label": "Otro.",
+				"value": "opc9"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0004",
+	"attributes": {
+		"type": "multiple","showSubquestionLabel":false,
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-b",
+		"block":"BLOQUE B. PARTICIPACIÓN Y DEMOCRACIA EN EL ESTADO",
+		"label": "4. ¿Qué tan de acuerdo o en desacuerdo está con las siguientes frases?",
+		"buttonText": "Continuar",
+		"subquestions":[
+			
+			{
+				"name": "subquestion",
+				"id": "preg0004-1",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "1. Las candidatas a gobernadora participan en condiciones de equidad en la contienda electoral.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+			{
+				"name": "subquestion",
+				"id": "preg0004-2",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "2. Los topes a los gastos de campaña para la elección a gobernadora del estado se respetan.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0004-3",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "3. Los medios de comunicación brindan una cobertura equitativa e imparcial sobre las candidatas a la gubernatura durante el proceso electoral.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+
+
+
+			{
+				"name": "subquestion",
+				"id": "preg0004-4",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "4. Los organismos electorales dan certeza de los resultados de las elecciones.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0004-5",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "5. El 4 de junio la ciudadanía del estado podrá votar con absoluta libertad.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0004-6",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "6. La información sobre los gastos de la actual campaña es accesible y transparente. ",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0005",
+	"attributes": {
+		"type": "priority",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-c",
+		"block":"BLOQUE C.  GOBERNADORA",
+		"label": "5. ¿Cuáles son las tres principales características que debe tener la próxima persona que gobierne el estado?",
+		"buttonText": "Continuar",
+
+		"subquestions":[
+
+			{"id": "preg0005-1","label":"Prioridad 1"},
+			{"id": "preg0005-2","label":"Prioridad 2"},
+			{"id": "preg0005-3","label":"Prioridad 3"}
+		],
+
+		"choices": [
+						{
+							"label": "Que tenga experiencia legislativa.",
+							"value": "opc1"
+						},
+						{
+							"label": "Que sea una persona honesta.",
+							"value": "opc2"
+						},
+						{
+							"label": "Que tenga experiencia administrativa.",
+							"value": "opc3"
+						},
+						{
+							"label": "Que sea una persona carismática.",
+							"value": "opc4"
+						},
+						{
+							"label": "Que sea una persona preparada.",
+							"value": "opc5"
+						},
+						{
+							"label": "Que sea una persona cercana a la ciudadanía.",
+							"value": "opc6"
+						},
+						{
+							"label": "Que sea líder de algún sector de la sociedad.",
+							"value": "opc7"
+						},
+						{
+							"label": "Que cumpla con sus promesas de campaña.",
+							"value": "opc8"
+						},
+						{
+							"label": "Que sea exitoso profesionalmente.",
+							"value": "opc9"
+
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc10"
+
+						},
+						{
+							"label": "Otro",
+							"value": "opc11"
+
+						}
+
+
+					]	
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0006",
+	"attributes": {
+		"type": "priority",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-c",
+		"block":"BLOQUE C.  GOBERNADORA",
+		"label": "6. ¿Cuáles son los 3 principales aspectos que debería tomar en cuenta para gobernar?",
+		"buttonText": "Continuar",
+
+		"subquestions":[
+
+			{"id": "preg0006-1","label":"Prioridad 1"},
+			{"id": "preg0006-2","label":"Prioridad 2"},
+			{"id": "preg0006-3","label":"Prioridad 3"}
+		],
+
+		"choices": [
+						{
+							"label": "Su opinión.",
+							"value": "opc1"
+						},
+						{
+							"label": "Las posturas de su partido político.",
+							"value": "opc2"
+						},
+						{
+							"label": "Lo que expresa la mayoría de las personas a través de estudios de opinión.",
+							"value": "opc3"
+						},
+						{
+							"label": "Lo que opine el presidente de la República. ",
+							"value": "opc4"
+						},
+						{
+							"label": "Lo que opinen los(as) legisladores(as).",
+							"value": "opc5"
+						},
+						{
+							"label": "Los compromisos que se hicieron durante el periodo de campaña.",
+							"value": "opc6"
+						},
+						{
+							"label": "Lo que dicen los medios de comunicación.",
+							"value": "opc7"
+						},
+						{
+							"label": "Otro",
+							"value": "opc8"
+
+						}
+
+
+					]	
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0007",
+	"attributes": {
+		"type": "priority",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-c",
+		"block":"BLOQUE C.  GOBERNADOR",
+		"label": "7. ¿Cuáles deberían ser sus 5 prioridades como gobernadora del Estado?",
+		"buttonText": "Continuar",
+		"subquestions":[
+
+			{"id": "preg0007-1","label":"Prioridad 1"},
+			{"id": "preg0007-2","label":"Prioridad 2"},
+			{"id": "preg0007-3","label":"Prioridad 3"},
+			{"id": "preg0007-4","label":"Prioridad 4"},
+			{"id": "preg0007-5","label":"Prioridad 5"}
+		],
+
+		"choices": [
+						{
+							"label": "Atraer inversión económica.",
+							"value": "opc1"
+						},
+						{
+							"label": "Combatir al crimen organizado.",
+							"value": "opc2"
+						},
+						{
+							"label": "Combatir la corrupción.",
+							"value": "opc3"
+						},
+						{
+							"label": "Impulsar la creación de empleos con salarios dignos.",
+							"value": "opc4"
+						},
+						{
+							"label": "Reducir la pobreza.",
+							"value": "opc5"
+						},
+						{
+							"label": "Cuidar del medio ambiente.",
+							"value": "opc6"
+						},
+						{
+							"label": "Garantizar el acceso a la justicia.",
+							"value": "opc7"
+						},
+						{
+							"label": "Erradicar los feminicidios.",
+							"value": "opc8"
+						},
+						{
+							"label": "Promover la igualdad entre mujeres y hombres.",
+							"value": "opc9"
+						},
+						{
+							"label": "Impulsar la agenda de género.",
+							"value": "opc10"
+						},
+						{
+							"label": "Promover la mejora de la educación.",
+							"value": "opc11"
+						},
+						{
+							"label": "Promover mejoras al sistema de salud.",
+							"value": "opc12"
+						},
+						{
+							"label": "Atraer más inversión en ciencia y tecnología.",
+							"value": "opc13"
+						},
+						{
+							"label": "Promover el gobierno abierto.",
+							"value": "opc14"
+						},
+						{
+							"label": "Mejorar la movilidad.",
+							"value": "opc15"
+						},
+						{
+							"label": "Impulsar la agenda de la comunidad LGBTIQ+.",
+							"value": "opc16"
+						},
+						{
+							"label": "Promover la agenda de grupos vulnerables.",
+							"value": "opc17"
+						},
+						{
+							"label": "Otro",
+							"value": "opc18"
+
+						}
+
+
+					]	
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0008",
+	"attributes": {
+		"type": "multiple","showSubquestionLabel":false,
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-d",
+		"block":"BLOQUE D. FISCALIZACIÓN Y FINANZAS PÚBLICAS ESTADO",
+		"label": "8. Para afrontar los retos que tiene el estado es necesario aumentar, mantener, disminuir o eliminar:",
+		"buttonText": "Continuar",
+		"subquestions":[
+			
+			{
+				"name": "subquestion",
+				"id": "preg0008-1",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "1. La recaudación de impuestos.  ",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+			{
+				"name": "subquestion",
+				"id": "preg0008-2",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "2. La deuda pública.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0008-3",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "3. El gasto público.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+
+
+
+			{
+				"name": "subquestion",
+				"id": "preg0008-4",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "4. La transparencia en el gasto público.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			}
+			
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg0009",
+	"attributes": {
+		"type": "multiple","showSubquestionLabel":false,
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-d",
+		"block":"BLOQUE D. FISCALIZACIÓN Y FINANZAS PÚBLICAS ESTADO",
+		"label": "9. Le mencionaré algunos impuestos vigentes en el estado, podría decirme si considera usted que estos impuestos deberían incrementarse, mantenerse, disminuirse o eliminarse. ",
+		"buttonText": "Continuar",
+		"subquestions":[
+			
+			{
+				"name": "subquestion",
+				"id": "preg0009-1",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "1. Sobre tenencia y uso de vehículos.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+			{
+				"name": "subquestion",
+				"id": "preg0009-2",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "2. Sobre la adquisición de vehículos automotores usados.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0009-3",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "3. Sobre la prestación de servicios de hospedaje.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+
+
+
+			{
+				"name": "subquestion",
+				"id": "preg0009-4",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "4. La venta final de bebidas con contenido alcohólico.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0009-5",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "5. A casas de empeño.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0009-6",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "6. Sobre erogaciones por remuneraciones al trabajo personal.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0009-7",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "7. Por la emisión de gases contaminantes a la atmósfera.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg0009-8",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "8. Sobre loterías, rifas, sorteos, concursos y juegos permitidos con cruce de apuestas.",
+					"choices": [
+						{
+							"label": "Incrementar.",
+							"value": "opc1"
+						},
+						{
+							"label": "Mantener.",
+							"value": "opc2"
+						},
+						{
+							"label": "Disminuir.",
+							"value": "opc3"
+						},
+						{
+							"label": "Eliminar.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			}	
+		]
+	}
+},
+
+
+
+
+
+{
+	"name": "question",
+	"id": "preg00010",
+	"attributes": {
+		"type": "multiple","showSubquestionLabel":true,
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS.",
+		"label": "10. En una escala del 0 al 10, donde 0 es el más bajo y 10 es el más alto, ¿Cómo evaluaría el funcionamiento de los siguientes programas públicos?",
+		"buttonText": "Continuar",
+		"subquestions":[
+			
+			{
+				"name": "subquestion",
+				"id": "preg00010-1",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "1. Programa de Desarrollo Social Familias Fuertes Salario Rosa.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00010-2",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "2. Programa de Desarrollo Social Familias Fuertes Apoyo a Personas Adultas Mayores.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00010-3",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "3. Comunidad Fuerte Edo. Méx.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00010-4",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "4. Familias Fuertes Canasta Edo. Méx.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00010-5",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "5. Programas del Consejo Mexiquense de Ciencia y Tecnología (COMECYT).",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			}
+			
+		]
+	}
+},
+
+
+
+
+
+
+
+{
+	"name": "question",
+	"id": "preg00011",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "11. ¿En qué acción pondría énfasis para crear empleos?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Promover programas de emprendimiento.",
+				"value": "opc1"
+			},
+			{
+				"label": "Atraer inversión privada.",
+				"value": "opc2"
+			},
+			{
+				"label": "Incrementar el gasto público.",
+				"value": "opc3"
+			},
+			{
+				"label": "Promover incentivos fiscales para las empresas que generen más empleos.",
+				"value": "opc4"
+			},
+			{
+				"label": "Brindar capacitación para el empleo.",
+				"value": "opc5"
+			},
+			{
+				"label": "Promover ferias de empleo.",
+				"value": "opc6"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc7"
+			},
+			{
+				"label": "Otro",
+				"value": "opc8"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00012",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "12. ¿En qué acción pondría énfasis para disminuir la pobreza?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Incrementar los recursos a programas sociales.",
+				"value": "opc1"
+			},
+			{
+				"label": "Crear más empleos.",
+				"value": "opc2"
+			},
+			{
+				"label": "Promover medidas para mejorar la educación básica.",
+				"value": "opc3"
+			},
+			{
+				"label": "Combatir la corrupción. ",
+				"value": "opc4"
+			},
+			{
+				"label": "Fomentar el turismo.",
+				"value": "opc5"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc6"
+			},
+			{
+				"label": "Otro",
+				"value": "opc7"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00013",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "13. ¿En qué acción pondría énfasis para combatir la corrupción?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Promover penas más severas para funcionarios(as) corruptos(as).",
+				"value": "opc1"
+			},
+			{
+				"label": "Realizar programas de educación cívica.",
+				"value": "opc2"
+			},
+			{
+				"label": "Transparentar la información. ",
+				"value": "opc3"
+			},
+			{
+				"label": "Fomentar la rendición de cuentas.",
+				"value": "opc4"
+			},
+			{
+				"label": "Promover el desarrollo de auditorías.",
+				"value": "opc5"
+			},
+			{
+				"label": "Velar por que las multas, penas y castigos contra funcionarios(as) corruptos(as) se cumplan.",
+				"value": "opc6"
+			},
+			{
+				"label": "Eliminar el fuero.",
+				"value": "opc7"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc8"
+			},
+			{
+				"label": "Otro",
+				"value": "opc9"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00014",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "14. ¿En qué acción pondría énfasis para mejorar la educación?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Promover la evaluación docente.",
+				"value": "opc1"
+			},
+			{
+				"label": "Mejorar la infraestructura de las escuelas existentes.",
+				"value": "opc2"
+			},
+			{
+				"label": "Otorgar becas a estudiantes destacados.",
+				"value": "opc3"
+			},
+			{
+				"label": "Otorgar becas a estudiantes en condiciones de pobreza.",
+				"value": "opc4"
+			},
+			{
+				"label": "Fomentar la construcción de más escuelas. ",
+				"value": "opc5"
+			},
+			{
+				"label": "Promover programas de capacitación docente.",
+				"value": "opc6"
+			},
+			{
+				"label": "Establecer diálogo directo con el sindicato de maestros para mejorar la educación.",
+				"value": "opc7"
+			},
+			{
+				"label": "Promover mejores planes y programas de estudio.",
+				"value": "opc8"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc9"
+			},
+			{
+				"label": "Otro",
+				"value": "opc10"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00015",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "15. ¿En qué acción pondría usted énfasis para mejorar la infraestructura? ",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Promover alianzas entre asociaciones público privadas",
+				"value": "opc1"
+			},
+			{
+				"label": "Dar mantenimiento a la infraestructura existente.",
+				"value": "opc2"
+			},
+			{
+				"label": "Atraer la inversión extranjera.",
+				"value": "opc3"
+			},
+			{
+				"label": "Establecer fondos para su financiamiento.",
+				"value": "opc4"
+			},
+			{
+				"label": "Fortalecer la colaboración con los gobiernos municipales y federal.",
+				"value": "opc5"
+			},
+			{
+				"label": "Fomentar el uso de nuevas tecnologías.",
+				"value": "opc6"
+			},
+			
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc7"
+			},
+			{
+				"label": "Otro",
+				"value": "opc8"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00016",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "16. ¿En qué acción pondría énfasis para mejorar la seguridad pública?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Incrementar las penas.",
+				"value": "opc1"
+			},
+			{
+				"label": "Incrementar los recursos.",
+				"value": "opc2"
+			},
+			{
+				"label": "Combatir la corrupción al interior de los cuerpos policíacos.",
+				"value": "opc3"
+			},
+			{
+				"label": "Profesionalizar a los cuerpos policíacos.",
+				"value": "opc4"
+			},
+			{
+				"label": "Solicitar la intervención de la Guardia Nacional.",
+				"value": "opc5"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc6"
+			},
+			{
+				"label": "Otro",
+				"value": "opc7"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00017",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "17. ¿En qué acción pondría énfasis para mejorar las condiciones de vida de las juventudes?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Impulsar la inserción de las juventudes en el ámbito laboral.",
+				"value": "opc1"
+			},
+			{
+				"label": "Garantizar el acceso de las juventudes a la educación superior.",
+				"value": "opc2"
+			},
+			{
+				"label": "Impulsar programas de movilidad estudiantil.",
+				"value": "opc3"
+			},
+			{
+				"label": "Incorporar educación sexual desde la educación básica. ",
+				"value": "opc4"
+			},
+			{
+				"label": "Impulsar campañas de planificación familiar para disminuir la tasa de embarazos en adolescentes.",
+				"value": "opc5"
+			},
+			{
+				"label": "Desarrollar programas para disminuir el consumo de drogas entre las juventudes. ",
+				"value": "opc6"
+			},
+			{
+				"label": "Promover programas de emprendimiento.",
+				"value": "opc7"
+			},
+			
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc8"
+			},
+			{
+				"label": "Otro",
+				"value": "opc9"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00018",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "18. ¿En qué acción pondría énfasis para mejorar las condiciones de vida de las mujeres? ",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Desarrollar programas para prevenir la violencia de género.",
+				"value": "opc1"
+			},
+			{
+				"label": "Promover la equidad de género en las escuelas.",
+				"value": "opc2"
+			},
+			{
+				"label": "Aumentar las penas a las personas que cometan algún delito contra las mujeres.",
+				"value": "opc3"
+			},
+			{
+				"label": "Despenalizar la interrupción voluntaria del embarazo.",
+				"value": "opc4"
+			},
+			{
+				"label": "Otorgar incentivos fiscales para que empresas contraten a más mujeres.",
+				"value": "opc5"
+			},
+			{
+				"label": "Financiar programas que erradiquen la violencia de género.",
+				"value": "opc6"
+			},
+			
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc7"
+			},
+			{
+				"label": "Otro",
+				"value": "opc8"
+			}
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00019",
+	"attributes": {
+		"type": "dropdown",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS. ",
+		"label": "19. ¿En qué acción pondría énfasis para mejorar el medio ambiente?",
+		"buttonText": "Continuar",
+		"choices": [
+			{
+				"label": "Fomentar la colaboración público privada en la gestión de los recursos naturales. ",
+				"value": "opc1"
+			},
+			{
+				"label": "Implementar planes de eficiencia para reducir la huella de carbono de los edificios de uso público. ",
+				"value": "opc2"
+			},
+			{
+				"label": "Promover el uso de transporte colectivo de bajas emisiones.",
+				"value": "opc3"
+			},
+			{
+				"label": "Realizar campañas de concientización sobre el uso del agua.",
+				"value": "opc4"
+			},
+			{
+				"label": "Otorgar incentivos fiscales a las empresas socialmente responsables.",
+				"value": "opc5"
+			},
+			{
+				"label": "Promover el uso de medios de transporte alternativos (bicicletas, autos eléctricos, entre otros).",
+				"value": "opc6"
+			},
+			{
+				"label": "Aumentar las penas para aquellas personas y empresas que cometan delitos ambientales.",
+				"value": "opc7"
+			},
+			{
+				"label": "Promover el uso de energías renovables en la industria.",
+				"value": "opc8"
+			},
+			{
+				"label": "Prefiero no contestar",
+				"value": "opc9"
+			},
+			{
+				"label": "Otro",
+				"value": "opc10"
+			}
+		]
+	}
+},
+
+
+{
+	"name": "question",
+	"id": "preg00020",
+	"attributes": {
+		"type": "priority",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-e",
+		"block":"BLOQUE E. TEMAS DE POLÍTICAS PÚBLICAS.",
+		"label": "20. ¿Cuál debería ser el orden de atención a los siguientes grupos vulnerables? (Por orden de preferencia).",
+		"buttonText": "Continuar",
+
+		"subquestions":[
+
+			{"id": "preg00020-1","label":"Preferencia 1"},
+			{"id": "preg00020-2","label":"Preferencia 2"},
+			{"id": "preg00020-3","label":"Preferencia 3"},
+			{"id": "preg00020-4","label":"Preferencia 4"},
+			{"id": "preg00020-5","label":"Preferencia 5"},
+			{"id": "preg00020-6","label":"Preferencia 6"},
+			{"id": "preg00020-7","label":"Preferencia 7"}
+		],
+
+		"choices": [
+						{
+							"label": "Mujeres",
+							"value": "opc1"
+						},
+						{
+							"label": "Personas con discapacidad",
+							"value": "opc2"
+						},
+						{
+							"label": "Personas de la comunidad LGBTIQ+",
+							"value": "opc3"
+						},
+						{
+							"label": "Pueblos y comunidades indígenas",
+							"value": "opc4"
+						},
+						{
+							"label": "Migrantes",
+							"value": "opc5"
+						},
+						{
+							"label": "Personas afrodescendientes",
+							"value": "opc6"
+						},
+						{
+							"label": "Infancias y juventudes ",
+							"value": "opc7"
+						}
+
+
+					]	
+	}
+},
+
+
+
+{
+	"name": "question",
+	"id": "preg00021",
+	"attributes": {
+		"type": "priority",
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-f",
+		"block":"BLOQUE F. SITUACIÓN DEL ESTADO Y TEMAS DE COYUNTURA.",
+		"label": "21. En su opinión, ¿Cuáles son los cinco problemas principales del estado? (Por orden de preferencia).",
+		"buttonText": "Continuar",
+
+		"subquestions":[
+
+			{"id": "preg00021-1","label":"Preferencia 1"},
+			{"id": "preg00021-2","label":"Preferencia 2"},
+			{"id": "preg00021-3","label":"Preferencia 3"},
+			{"id": "preg00021-4","label":"Preferencia 4"},
+			{"id": "preg00021-5","label":"Preferencia 5"}
+		],
+
+		"choices": [
+						{
+							"label": "Contaminación",
+							"value": "opc1"
+						},
+						{
+							"label": "Feminicidios",
+							"value": "opc2"
+						},
+						{
+							"label": "Violencia de género",
+							"value": "opc3"
+						},
+						{
+							"label": "Corrupción",
+							"value": "opc4"
+						},
+						{
+							"label": "Delincuencia organizada",
+							"value": "opc5"
+						},
+						{
+							"label": "Desconfianza en las instituciones",
+							"value": "opc6"
+						},
+						{
+							"label": "Desempleo",
+							"value": "opc7"
+						},
+						{
+							"label": "Desigualdad",
+							"value": "opc8"
+						},
+						{
+							"label": "Discriminación",
+							"value": "opc9"
+						},
+						{
+							"label": "Racismo",
+							"value": "opc10"
+						},
+						{
+							"label": "El servicio de salud pública",
+							"value": "opc11"
+						},
+						{
+							"label": "Escasez de agua",
+							"value": "opc12"
+						},
+						{
+							"label": "Impunidad",
+							"value": "opc13"
+						},
+						{
+							"label": "Inadecuada planeación del desarrollo urbano",
+							"value": "opc14"
+						},
+
+						{
+							"label": "Inseguridad",
+							"value": "opc15"
+						},
+						{
+							"label": "La educación que se imparte",
+							"value": "opc16"
+						},
+						{
+							"label": "La falta de respeto al Estado de Derecho",
+							"value": "opc17"
+						},
+						{
+							"label": "La pobreza",
+							"value": "opc18"
+						},
+						{
+							"label": "Regulaciones sobre el uso de suelo",
+							"value": "opc19"
+						},
+						{
+							"label": "Transporte público",
+							"value": "opc20"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc22"
+						},
+						{
+							"label": "Otro",
+							"value": "opc23"
+
+						}
+
+
+					]	
+	}
+},
+
+
+{
+	"name": "question",
+	"id": "preg00022",
+	"attributes": {
+		"type": "multiple","showSubquestionLabel":false,
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-f",
+		"block":"BLOQUE F. SITUACIÓN DEL ESTADO Y TEMAS DE COYUNTURA.",
+		"label": "22. A continuación, le mencionaré algunos temas de coyuntura en la vida pública del estado. Por favor, indique qué tan de acuerdo o en desacuerdo está con cada uno de ellos.",
+		"buttonText": "Continuar",
+		"subquestions":[
+			
+			{
+				"name": "subquestion",
+				"id": "preg00022-1",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "1. Las parejas del mismo sexo puedan adoptar menores en la entidad. ",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo.",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+			{
+				"name": "subquestion",
+				"id": "preg00022-2",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "2. La interrupción voluntaria del embarazo pueda realizarse de forma legal y en el sector salud de forma gratuita y segura.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo.",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00022-3",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "3. En el último año los feminicidios se han mantenido al alza.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo.",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+
+
+
+			{
+				"name": "subquestion",
+				"id": "preg00022-4",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "4. En el último año las personas en situación de pobreza extrema aumentaron.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo.",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00022-5",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "5. En el estado los ingresos de los hombres son superiores a los de las mujeres.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo.",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00022-6",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "6. El principal problema del estado es la inseguridad. ",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo.",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			},
+
+
+
+			{
+				"name": "subquestion",
+				"id": "preg00022-7",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "7.  En el último año los casos de violencia de género han aumentado en la entidad.",
+					"choices": [
+						{
+							"label": "Totalmente de acuerdo.",
+							"value": "opc1"
+						},
+						{
+							"label": "Algo de acuerdo.",
+							"value": "opc2"
+						},
+						{
+							"label": "Algo en desacuerdo.",
+							"value": "opc3"
+						},
+						{
+							"label": "Totalmente en desacuerdo.",
+							"value": "opc4"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc5"
+						}
+					]	
+				}	
+			}
+		]
+	}
+},
+
+
+{
+	"name": "question",
+	"id": "preg00023",
+	"attributes": {
+		"type": "multiple","showSubquestionLabel":true,
+		"visible":false,
+		"required": true,
+		"blockID":"bloque-f",
+		"block":"BLOQUE F. SITUACIÓN DEL ESTADO Y TEMAS DE COYUNTURA.",
+		"label": "23. En una escala del 0 al 10, donde 0 es el más bajo y 10 es el más alto, ¿Cómo calificaría el desempeño de cada una de las siguientes instituciones?",
+		"buttonText": "Continuar",
+		"subquestions":[
+			
+			{
+				"name": "subquestion",
+				"id": "preg00023-1",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "1. Gobierno del Estado de México.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00023-2",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "1. Instituto Electoral del Estado de México.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00023-3",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "3. LXI Legislatura del Estado de México.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00023-4",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "4. Fiscalía General de Justicia del Estado de México.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00023-5",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "5. Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00023-6",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "6. Tribunal Electoral del Estado de México.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00023-7",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "7. Tribunal de Justicia Administrativa del Estado de México.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			},
+
+
+			{
+				"name": "subquestion",
+				"id": "preg00023-8",
+				"attributes": {
+					"type": "dropdown",
+					"visible":false,
+					"required": true,
+					"label": "8. Comisión de Derechos Humanos del Estado México.",
+					"choices": [
+						{
+							"label": "0",
+							"value": "opc1"
+						},
+						{
+							"label": "1",
+							"value": "opc2"
+						},
+						{
+							"label": "2",
+							"value": "opc3"
+						},
+						{
+							"label": "3",
+							"value": "opc4"
+						},
+						{
+							"label": "4",
+							"value": "opc5"
+						},
+						{
+							"label": "5",
+							"value": "opc6"
+						},
+						{
+							"label": "6",
+							"value": "opc7"
+						},
+						{
+							"label": "7",
+							"value": "opc8"
+						},
+						{
+							"label": "8",
+							"value": "opc9"
+						},
+						{
+							"label": "9",
+							"value": "opc10"
+						},
+						{
+							"label": "10",
+							"value": "opc11"
+						},
+						{
+							"label": "Prefiero no contestar",
+							"value": "opc12"
+						}
+					]	
+				}	
+			}
+			
+			
+			
+		]
+	}
+},
+
+
+
+{
+	"name": "question",
+	"id": "preg00024",
+	"attributes": {
+		"type": "multiple-text",
+		"showSubquestionLabel":true,
+		"visible":false,
+		"required": false,
+		"blockID":"bloque-f",
+		"block":"BLOQUE G. TRAYECTORIA PROFESIONAL",
+		"label": "24. Mencione 3 aspectos que desee destacar de su trayectoria:",
+		"buttonText": "Continuar",
+		"subquestions":[
+			{
+				"name": "subquestion",
+				"id": "preg00024-1",
+				"attributes": {
+					"type": "text",
+					"visible":false,
+					"required": false,
+					"label": "Aspecto 1"
+						
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00024-2",
+				"attributes": {
+					"type": "text",
+					"visible":false,
+					"required": false,
+					"label": "Aspecto 2"
+						
+				}	
+			},
+			{
+				"name": "subquestion",
+				"id": "preg00024-3",
+				"attributes": {
+					"type": "text",
+					"visible":false,
+					"required": false,
+					"label": "Aspecto 3"
+						
+				}	
+			}	
+		]
+	}
+},
+
+{
+	"name": "question",
+	"id": "preg00025",
+	"attributes": {
+		"type": "multiple-text",
+		"showSubquestionLabel":true,
+		"visible":false,
+		"required": false,
+		"blockID":"bloque-f",
+		"block":"BLOQUE G. TRAYECTORIA PROFESIONAL",
+		"label": "25. Por favor, en no más de 500 palabras, conteste la siguiente pregunta:",
+		"buttonText": "Continuar",
+		"subquestions":[
+			{
+				"name": "subquestion",
+				"id": "preg00024-1",
+				"attributes": {
+					"type": "text",
+					"visible":false,
+					"required": false,
+					"label": "¿Por qué los(as) ciudadanos(as) deberían de votar por usted el próximo 4 de junio?"
+						
+				}	
+			}
+		]
+	}
+},
+
+{
+	"name": "end-screen",
+	"id": "end-screen",
+	"attributes": {
+		"label": "Gracias por participar",
+		"description": "Fin de la encuesta",
+		"buttonText": "Guardar respuestas",
+		"cancelButtonText": "Reiniciar",
+		"required": true,
+		"visible":true,
+		"attachment": {
+			"type": "image",
+			"url":
+			"static/logos/LOGOVOTO1.png"
+		},
+		"attachmentMaxWidth": "300px"
+	}
+}
+
+
+]
